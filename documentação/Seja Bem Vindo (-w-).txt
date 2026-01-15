@@ -1,0 +1,4 @@
+PROJETO WINDOWS 2.0 --> app CLI feita em python pra simular um gerenciador de arquivos
+
+Descobri a biblioteca OS e começei a estudar ela. Esse é o resultado do estudos!
+

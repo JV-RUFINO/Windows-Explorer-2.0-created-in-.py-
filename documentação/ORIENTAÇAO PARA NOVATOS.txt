@@ -1,0 +1,18 @@
+1) Apesar de existirem 4 pastas(5 contando com o ambiente-virtual) na pratica a que importa é a "código-fonte".
+		- Amb. virtual é um suporte
+		- Banco de dados existe por capricho
+		- testes é...testes
+
+2) código-fonte é composto de 4 pastas:
+		- infra-basic: componentes e funções essenciais usada pelas pastas a seguir
+		- interação_user: feita para ser usada pelo usuario. Ela é o produto final.
+		- model_arvore: POO/OOP baseado numa arvore e seus galhos:
+			>> Galho = Pastas 	&	>> Fruto = Arquivos 
+		- parte_logica: funções para usar na "interação_user"
+
+3) Para ativar o código, você deve:
+		1ª -> acessar o código-fonte
+		2ª -> 	...   a interação_user
+		3ª ->	...	MAIN.py
+
+ATENÇÃO! MAIN.PY É O ARQUIVO QUE VOCÊ DEVE RODAR PARA TER A EXPERIÊNCIA COMPLETA DA APP.

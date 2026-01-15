@@ -1,0 +1,15 @@
+OOP/POO PARA REPRESENTAR AS PASTAS E ARQUIVOS BASEADOS EM UMA ARVORE
+
+abstratos   -> 
+		>> desconhecido  = não sei se isso existe
+		>> identificado  = sei que existe mas não sei o que é
+		>> reino_plantae = base para as 2 anteriores
+
+concretos   ->
+		>> cartão_fruto  = arquivo
+		>> galho_conector= pasta
+
+utilitarios ->
+		>> afiliados	     = banco-de-dados usado pelo galho_conector
+		>> corrente_cartório = realiza a mesma ação para vários galhos/frutos
+		>> genealogista	     = mexe com o nome/genealogia dos galhos/frutos

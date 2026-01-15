@@ -1,0 +1,2 @@
+como ativar o ambiente virtual
+	-> .\ambiente-virtual\Scripts\activate

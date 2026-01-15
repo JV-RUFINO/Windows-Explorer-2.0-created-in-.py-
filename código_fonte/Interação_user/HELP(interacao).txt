@@ -1,0 +1,8 @@
+PRODUTO FINAL DO CÓDIGO E FEITO PRA SER USADO DIRETAMENTE PELO USUÁRIO
+
+MAIN -> roda a CLI, um loop de inputs com 3 opções
+	1 -> Verificar entidade 
+	2 -> Criar_Pasta
+		( as 2 opções acima são baseadas nas pastas contidas na "parte_lógica" )
+
+	3 -> Sair		=> Encerra o loop e finaliza o app
