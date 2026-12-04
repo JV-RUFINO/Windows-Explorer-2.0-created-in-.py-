@@ -6,11 +6,14 @@ parente , raiz = arquivo.parent, arquivo.parents[1]
 caminho.append(str(raiz))
 
 # PASTAS IRMÃS
-from .reino_plantae     import Reino_Plantae    as Plantae
+try:
+    from reino_plantae      import Reino_Plantae    as Plantae
+except ImportError:
+    from .reino_plantae     import Reino_Plantae    as Plantae
 
 # PASTAS PRIMAS-DISTANTES
-from codigo_exterior    import Etiquetas
-from codigo_exterior    import os_dlc
+from codigo_exterior        import Etiquetas
+from codigo_exterior        import os_dlc
 
 '=== CÓDIGO REAL ==='
 

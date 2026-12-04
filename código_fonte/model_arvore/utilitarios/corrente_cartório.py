@@ -14,7 +14,9 @@ from codigo_exterior import Etiquetas
 from collections.abc import Iterable as Iteravel
 from typing          import Any      as Qualquer
 
+
 '=== CÓDIGO REAL ==='
+
 
 class Corrente_Cartório:
     'FUNÇÃO: realizar um comando para todos os cartões de uma vez'
@@ -78,7 +80,9 @@ class Corrente_Cartório:
         
         return [bla for bla in _.rodar()]    
 
+
 '=== TESTES ==='
+
 
 if __name__ == "__main__":
     ...

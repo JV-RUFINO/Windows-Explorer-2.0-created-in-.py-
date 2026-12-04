@@ -8,7 +8,11 @@ parente , raiz = arquivo.parent, arquivo.parents[1]
 caminho.append(str(raiz))
 
 # PASTAS IRMÃS
-from .cartão_fruto          import Cartão_fruto        as CF
+try:
+    from cartão_fruto          import Cartão_fruto        as CF
+except ImportError:
+    from .cartão_fruto          import Cartão_fruto        as CF
+
 from utilitarios.afiliados  import Afiliados           as AF
 
 # PASTAS PRIMAS

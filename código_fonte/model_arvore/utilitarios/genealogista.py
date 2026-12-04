@@ -1,6 +1,9 @@
+
 from os import sep
 
+
 '=== CÓDIGO REAL ==='
+
 
 class Genealogista_Vegetal: # Herda Reino Plantae
     def __init__( _ , nome: str):
@@ -21,7 +24,9 @@ class Genealogista_Vegetal: # Herda Reino Plantae
     def parentesco(_) -> list: # listagem de todos as pastas que procedem o arquivo até o penultimo
         return _.genealogia[:-1]
 
+
 '=== TESTES ==='
+
 
 if __name__ == "__main__":
     nome = '1\dos\ges\cses'

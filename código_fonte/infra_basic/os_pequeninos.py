@@ -1,7 +1,11 @@
 # PASTAS IRMÃS
 
-from .etiquetas_arvore import Etiquetas
-from .varreduras import *
+try:
+    from .etiquetas_arvore import Etiquetas
+    from .varreduras import *
+except ImportError:
+    from etiquetas_arvore import Etiquetas
+    from varreduras import *
 
 # IMPORTAÇÕES GERAIS
 

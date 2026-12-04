@@ -6,7 +6,10 @@ parente , raiz = arquivo.parent, arquivo.parents[1]
 caminho.append(str(raiz))
 
 # PASTAS IRMÃS
-from .reino_plantae import Reino_Plantae as Angiosperma
+try:
+    from reino_plantae      import Reino_Plantae    as Angiosperma
+except ImportError:
+    from .reino_plantae     import Reino_Plantae    as Angiosperma
 
 # PASTAS PRIMAS
 from utilitarios.genealogista import Genealogista_Vegetal

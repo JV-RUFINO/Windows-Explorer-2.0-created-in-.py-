@@ -15,7 +15,9 @@ from collections.abc import Generator as Gerador     , Sized
 from typing          import List      as Lista       , Any 
 from dataclasses     import dataclass as modeloDados , field as variavel
 
+
 '=== CÓDIGO REAL ==='
+
 
 @modeloDados
 class Afiliados(Sized):
@@ -71,6 +73,10 @@ class Afiliados(Sized):
 
     def __len__( _ ) -> int:
         return len(_.__afiliados)
+
+
+'=== TESTES ==='
+
 
 if __name__ == "__main__":
     print(Afiliados())
