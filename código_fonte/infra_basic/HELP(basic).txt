@@ -1,0 +1,7 @@
+COMPONENTES E FUNÇÕES ESSÊNCIAIS PARA AS OUTRAS PARTES DO CÓDIGO
+
+etiquetas_arvore -> usado para identificar de forma rapida e prática as POO/OOP da model_arvore
+
+os_pequeninos	 -> funções essenciais que aproveitam da biblioteca os
+
+varreduras	 -> (ignore é só uma extenção do "os_pequeninos")

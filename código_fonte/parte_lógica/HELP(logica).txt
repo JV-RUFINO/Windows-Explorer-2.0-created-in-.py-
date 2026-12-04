@@ -1,0 +1,7 @@
+CONTÉM AS OPÇÕES USADAS NA INTERAÇÃO_USER(exceto SAIR)
+
+procurar_entidade -> 1ª opção do loop
+	mande a localização do arquivo/pasta que ele retorna com base no model-arvore
+
+criar_galho	  -> 2ª opção do loop
+	cria um galho/pasta
