@@ -19,12 +19,12 @@ from model_arvore.abstratos.identificado        import Planta_Identificada
 # UTILITARIOS
 
 try:
-    from utilitarios.corrente_cartório              import Corrente_Cartório
-    from utilitarios.afiliados                      import Afiliados
+    from utilitarios.corrente_cartório          import Corrente_Cartório
+    from utilitarios.afiliados                  import Afiliados
 except ImportError:
-    from .utilitarios.corrente_cartório              import Corrente_Cartório
-    from .utilitarios.afiliados                      import Afiliados
-    
+    from .utilitarios.corrente_cartório         import Corrente_Cartório
+    from .utilitarios.afiliados                 import Afiliados
+
 
 if __name__ == '__main__':
     ...

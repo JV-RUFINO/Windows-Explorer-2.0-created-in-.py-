@@ -1,32 +1,32 @@
 from __future__ import annotations
 
-from sys import path as caminho
-from pathlib import Path as Caminhozão
+try:
+    from adc_caminho            import Adcionar_Caminhos
+except ModuleNotFoundError:
+    from .adc_caminho           import Adcionar_Caminhos
 
-arquivo = Caminhozão(__file__).resolve()
-parente , raiz = arquivo.parent, arquivo.parents[1]
-caminho.append(str(raiz))
+Adcionar_Caminhos()
 
 # PASTAS IRMÃS
 try:
-    from cartão_fruto          import Cartão_fruto        as CF
+    from cartão_fruto           import Cartão_fruto             as CF
 except ImportError:
-    from .cartão_fruto          import Cartão_fruto        as CF
+    from .cartão_fruto          import Cartão_fruto             as CF
 
-from utilitarios.afiliados  import Afiliados           as AF
+from utilitarios.afiliados      import Afiliados                as AF
 
 # PASTAS PRIMAS
-from abstratos.desconhecido import Possivel_Planta     as PP
-from abstratos.identificado import Planta_Identificada as PI
+from abstratos.desconhecido     import Possivel_Planta          as PP
+from abstratos.identificado     import Planta_Identificada      as PI
 
 # PASTAS PRIMAS-DISTANTES
-from codigo_exterior        import Etiquetas
-from codigo_exterior        import os_dlc
+from codigo_exterior            import Etiquetas
+from codigo_exterior            import os_dlc
 
 # IMPORTAÇÕES GERAIS
-from os                     import sep
-from collections.abc        import Collection          as Coleção
-from typing                 import Any , List          as Lista
+from os                         import sep
+from collections.abc            import Collection               as Coleção
+from typing                     import Any , List               as Lista
 
 '=== CÓDIGO REAL ==='
 

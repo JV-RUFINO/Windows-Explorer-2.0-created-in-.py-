@@ -1,13 +1,18 @@
-from sys import path as caminho
-from pathlib import Path as Caminhozão
+from __future__ import annotations
 
-arquivo = Caminhozão(__file__).resolve()
-parente , raiz = arquivo.parent, arquivo.parents[1]
-caminho.append(str(raiz))
+try:
+    from adc_2_caminho            import Adcionar_Caminhos
+except ModuleNotFoundError:
+    from .adc_2_caminho           import Adcionar_Caminhos
+
+Adcionar_Caminhos()
 
 # PROCURA ORIGINAL
 
-from .proc_simples   import procura_simples
+try:
+    from proc_simples   import procura_simples
+except ModuleNotFoundError:
+    from .proc_simples   import procura_simples
 
 # MODEL ARVORE
 

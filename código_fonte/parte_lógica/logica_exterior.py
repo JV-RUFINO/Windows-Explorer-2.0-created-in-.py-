@@ -9,7 +9,7 @@ from model_arvore import Cartão_fruto, Galho_conector, Corrente_Cartório, Plan
 
 from infra_basic.etiquetas_arvore import Etiquetas
 
-from infra_basic.os_pequeninos import Verificar_Entidade , Linkzin
+from infra_basic.os_pequeninos import Verificar_Entidade , Linkzin , Adcionar_Caminhos
 
 if __name__ == "__main__":
     ...

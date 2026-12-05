@@ -1,9 +1,11 @@
-from sys import path as caminho
-from pathlib import Path as Caminhozão
+from __future__ import annotations
 
-arquivo = Caminhozão(__file__).resolve()
-parente , raiz = arquivo.parent, arquivo.parents[1]
-caminho.append(str(raiz))
+try:
+    from adc_2_caminho            import Adcionar_Caminhos
+except ModuleNotFoundError:
+    from .adc_2_caminho           import Adcionar_Caminhos
+
+Adcionar_Caminhos()
 
 # MODELO ARVORE
 
@@ -21,7 +23,7 @@ from collections.abc import Coroutine , Generator , Iterable
 '=== CÓDIGO REAL ==='
 
 def corrotina_basica(corrotina) -> Coroutine:
-    def funcao(exigencia) -> Coroutine:
+    def funcao(exigencia):
         while True:
             entrada = yield
             
@@ -85,7 +87,7 @@ def multiplicador( corrotina : Coroutine , necessidade : Iterable ) -> Generator
 
 # FOCO DO ARQUIVO -- PROCURA SIMPLES
 
-def procura_simples() -> Coroutine:
+def procura_simples():
     '''
     EX = procura_simples() -> next(EX) -> EX.send('exemplo') -> RESULTADO = EX.send(Galho_conector) -> { ... } ...
     -

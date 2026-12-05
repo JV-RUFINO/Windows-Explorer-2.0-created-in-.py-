@@ -60,6 +60,14 @@ def Procura_Link(endereço : str) -> list:
         
     return [endereço,verificação]
 
+def Adcionar_Caminhos():
+    from sys        import path as caminho
+    from pathlib    import Path as Caminhozão
+
+    arquivo = Caminhozão(__file__).resolve()
+    parente , raiz = arquivo.parent, arquivo.parents[1]
+    caminho.append(str(raiz))
+
 
 '=== TESTES ==='
 
@@ -69,4 +77,12 @@ if __name__ == "__main__":
     print(Procura_Link('exemplo.txt'))
 
     print(Verificar_Entidade(Linkzin('código_fonte/infra_basic'),getcwd= True))
+
+    from sys import path as caminho
+
+    print(caminho)
+
+    Adcionar_Caminhos()
+
+    print(caminho)
 

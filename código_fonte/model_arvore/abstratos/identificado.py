@@ -1,9 +1,9 @@
-from sys import path as caminho
-from pathlib import Path as Caminhozão
+try:
+    from adc_caminho            import Adcionar_Caminhos
+except ModuleNotFoundError:
+    from .adc_caminho           import Adcionar_Caminhos
 
-arquivo = Caminhozão(__file__).resolve()
-parente , raiz = arquivo.parent, arquivo.parents[1]
-caminho.append(str(raiz))
+Adcionar_Caminhos()
 
 # PASTAS IRMÃS
 try:
